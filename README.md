@@ -4,6 +4,14 @@
 
 `LuciaSwap` 是一个面向 **GTA VI Xbox Series `v1.0.2.1`（Build `1794606036`）+ [LarpCity](https://github.com/larpcity/larp)** PC 转译层的轻量级中文人物换模插件。支持把主角 **露西亚（Lucia）**（或当前操控角色）实时替换为游戏内任意其他剧情人物（如 **曼迪 `cs_mandy`**）、街头 NPC、制服角色、帮派成员或动物模型，并随时一键安全还原。
 
+## 运行前提与兼容性说明
+
+- **无需额外安装 Mod 框架或运行库**：Release 压缩包已内置静态链接的钩子核心 `ViceHook.dll` 与插件本体，**不需要**额外安装 ScriptHook VI、Kerosene、OpenIV 或 VC++ 运行库。
+- **必需环境**：
+  1. **PC 转译层**：[LarpCity](https://github.com/larpcity/larp)（推荐 `v1.2.4` 及以上，自带 `mods\` 目录加载器）；
+  2. **游戏版本**：GTA VI Xbox Series **`v1.0.2.1`**（PE 时间戳 / Build `1794606036`，`game_scarlett_master.exe`）。其他游戏版本或未来的官方 PC 版因原生函数地址与偏移不同，暂不兼容。
+- **版本状态**：当前为 `v1.0.0` 早期测试版（已完成对 Build `1794606036` 全部 6,820 个原生函数的离线自检）。如实机游玩遇到任何问题，欢迎提交 Issue 并附上 `Larp\mods\ViceHook.log`。
+
 ---
 
 ## 功能特性
