@@ -1,0 +1,22 @@
+# Build outputs and release packages
+build/
+dist/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.asi
+*.exe
+*.zip
+
+# Runtime logs and state files
+*.log
+*.state.ini
+
+# Editor / OS
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
